@@ -1,1 +1,2 @@
-Welcome to the top-rated-movie-list wiki!
+# Welcome to the top-rated-movie-list wiki!
+* [[Ticket Distribution]]
