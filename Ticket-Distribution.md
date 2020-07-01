@@ -1,4 +1,4 @@
-# Ticket Distribution:
+## Ticket Distribution:
 Rating[1,2,3,5,8,13]
 
 We distributed the ticket rating according to the order of factualization.
